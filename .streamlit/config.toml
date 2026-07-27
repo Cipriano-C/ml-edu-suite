@@ -1,0 +1,13 @@
+# Configuración de tema visual de la Suite.
+# En Streamlit Community Cloud los ajustes de [server] los gestiona la
+# plataforma, por eso aquí solo definimos el tema (lo que afecta la apariencia).
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F6FF"
+textColor = "#0F172A"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
